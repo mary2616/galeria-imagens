@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('https://cdn.pixabay.com/photo/2015/07/31/20/35/background-869580_1280.png');
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    justify-items: center;
+
+}
+
+.fotografia:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s;
+}
+
+.fotografia img {
+    max-width: 100%;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.fotografia h2 {
+    margin: 5px 0;
+    font-size: 30px;
+    color: #161515;
+}
+
+.fotografia p {
+    font-size: 25px;
+    color: #FFF;
+}
+
+footer {
+    position: fixed;
+    height: 20px;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #222;
+    color: white;
+    text-align: center;
+    padding-bottom: 25px;
+}
+
+main {
+    margin-bottom: 60px;
+}
